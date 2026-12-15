@@ -4,7 +4,7 @@ Boilerplate for developing Node.js applications in TypeScript with [Vite+](https
 
 ## Requirements
 
-- [Vite+](https://viteplus.dev/guide) (optional global install: `curl -fsSL https://vite.plus | bash`)
+- [Vite+](https://viteplus.dev/guide) (global install: `curl -fsSL https://vite.plus | bash`)
 - Node.js and pnpm are provisioned automatically via `devEngines` in `package.json`.
 
 ## Getting Started
