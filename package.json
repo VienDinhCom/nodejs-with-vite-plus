@@ -1,0 +1,29 @@
+{
+  "name": "nubjs-with-vite-plus",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "start": "nub src/main.ts",
+    "check": "vp check",
+    "fix": "vp check --fix"
+  },
+  "devDependencies": {
+    "@nubjs/types": ">=0.4.13 <=0.11.4",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vite-plus": "^1.10.0"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "nub",
+      "version": "^0.11.4",
+      "onFail": "ignore"
+    },
+    "runtime": {
+      "name": "node",
+      "version": "^24.21.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "nub@0.11.4"
+}
