@@ -4,7 +4,10 @@
   "type": "module",
   "scripts": {
     "start": "vpx src/main.ts",
-    "dev": "vpx --watch src/main.ts"
+    "dev": "vpx --watch src/main.ts",
+    "test": "vp test",
+    "check": "vp check",
+    "fix": "vp check --fix"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

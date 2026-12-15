@@ -19,9 +19,9 @@ vp run dev        # watch src/main.ts and rerun on changes
 ```bash
 vp run start      # run src/main.ts once
 vp run dev        # run src/main.ts in watch mode (vpx --watch)
-vp check          # format, lint, and type-check
-vp check --fix    # auto-fix formatting and lint issues
-vp test           # run tests with Vitest
+vp run check      # format, lint, and type-check
+vp run fix        # auto-fix formatting and lint issues
+vp run test       # run tests with Vitest
 ```
 
 The pre-commit hook in `.vite-hooks/pre-commit` runs `vp staged`, applying `vp check --fix` to staged files.
